@@ -1,4 +1,5 @@
-﻿using LINQ_2.Data;
+﻿// This Code was made by Eng Saif :)
+using LINQ_2.Data;
 using System.Collections.Generic;
 using System.Diagnostics.CodeAnalysis;
 using System.Net.Http.Headers;
@@ -11,10 +12,6 @@ namespace LINQ_2
     {
         static void Main(string[] args)
         {
-
-
-
-
 
             #region Restriction
             //// 1.
